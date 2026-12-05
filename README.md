@@ -195,18 +195,6 @@ python test.py --dataset "path to Anet.json" --hashcode_size 64 --device cuda:0 
   - `--weight_path`: the path to the weights to be loaded.
 
 
- ## Citation
-
-If you find this repository useful, please consider citing our work. This project builds upon the code and datasets released by the authors of **AVHash**; please also cite the AVHash paper.
-
-```bibtex
-@inproceedings{zhou2024avhash,
-  title     = {AVHash: Joint Audio-Visual Hashing for Video Retrieval},
-  author    = {Zhou, Yuxiang and Sun, Zhe and Liu, Rui and Chen, Yong and Zhang, Dell},
-  booktitle = {Proceedings of the ACM International Conference on Multimedia (ACM MM)},
-  year      = {2024}
-}
-```
 
  ## Contact
 
